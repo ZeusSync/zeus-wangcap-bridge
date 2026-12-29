@@ -1,4 +1,4 @@
-# zeus-wangcap-bridge
+# @zeusinvertos/wangcap-id-bridge
 
 Utilitas WhatsApp performa tinggi berbasis Rust dan WebAssembly.
 

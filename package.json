@@ -1,7 +1,7 @@
 {
-  "name": "zeus-wangcap-bridge",
+  "name": "@zeusinvertos/wangcap-id-bridge",
   "version": "1.0.0",
-  "description": "Utilitas WhatsApp performa tinggi berbasis Rust dan WebAssembly — fork ZeusSync. https://revinzabotz.eu.cc",
+  "description": "Utilitas WhatsApp performa tinggi berbasis Rust dan WebAssembly \u2014 fork ZeusSync. https://revinzabotz.eu.cc",
   "author": "Revinza",
   "license": "MIT",
   "repository": {
@@ -28,8 +28,7 @@
     "build:ts": "bun build ts/index.ts --outfile dist/index.js",
     "prebuild": "rm -rf dist",
     "postbuild": "tsc -p tsconfig.json --outDir dist",
-    "build": "bun run prebuild && bun run build:wasm && bun run build:ts && bun run postbuild",
-    "prepublishOnly": "bun run build"
+    "build": "bun run prebuild && bun run build:wasm && bun run build:ts && bun run postbuild"
   },
   "devDependencies": {
     "@mitata/counters": "^0.0.8",
@@ -46,5 +45,8 @@
   "homepage": "https://github.com/ZeusSync/zeus-wangcap-bridge#readme",
   "bugs": {
     "url": "https://github.com/ZeusSync/zeus-wangcap-bridge/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
