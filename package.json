@@ -36,10 +36,17 @@
     "@types/node": "^24.10.1",
     "@whiskeysockets/libsignal-node": "git+https://github.com/whiskeysockets/libsignal-node",
     "audio-decode": "^2.1.3",
-    "zeus-bails": "^1.3.10",
     "mitata": "^1.0.34",
     "sharp": "^0.34.5",
     "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "zeus-bails": "*"
+  },
+  "peerDependenciesMeta": {
+    "zeus-bails": {
+      "optional": true
+    }
   },
   "private": false,
   "homepage": "https://github.com/ZeusSync/zeus-wangcap-bridge#readme",
